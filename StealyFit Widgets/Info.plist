@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSExtension</key>
+	<dict>
+		<key>NSExtensionPointIdentifier</key>
+		<string>com.apple.widgetkit-extension</string>
+	</dict>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>StealyFit needs your location to track workout routes with GPS and show your path on a map.</string>
+	<key>NSHealthShareUsageDescription</key>
+	<string>StealyFit reads health data to display your heart rate and fitness metrics during workouts.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>StealyFit saves your workout data to Apple Health so you can track your fitness progress over time.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>StealyFit uses the camera to scan food barcodes for quick and accurate nutrition tracking.</string>
+</dict>
+</plist>
